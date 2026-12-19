@@ -1,0 +1,13 @@
+feature,kruskal_stat,p_value,significant_alpha_0_05
+annual_volatility_cv,11.5164,0.0006898664425310827,True
+avg_creation_latency_sec,11.4197,0.0007267065601273274,True
+pct_fast_arrival,9.7064,0.0018362713931363032,True
+total_events,6.2263,0.012586782701097393,True
+pct_night_event,4.5745,0.03245123547224044,True
+avg_duration_min,3.1767,0.0746966372416424,False
+median_duration_min,2.46,0.11677698315972707,False
+pct_fast_dispatch,2.3714,0.12357579157133874,False
+p90_duration_min,2.2415,0.13435397335799223,False
+pct_event_not_found,1.4007,0.2366063620222424,False
+pct_hospital_transfer,1.4006,0.23662374565210945,False
+pct_priority_1,0.859,0.35402480403135006,False

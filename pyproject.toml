@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daeh-prehospital-clustering"
+version = "0.1.0"
+description = "Unsupervised segmentation of prehospital emergency response zones from DAEH public records (Dominican Republic, 2024-2026)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Juan Antonio Perez Crespo" }]
+keywords = ["clustering", "emergency-services", "duckdb", "mlflow", "pandera", "streamlit"]
+dependencies = [
+    "duckdb>=1.1",
+    "pandas",
+    "numpy",
+    "pyarrow",
+    "pandera",
+    "scikit-learn",
+    "hdbscan",
+    "umap-learn",
+    "scipy",
+    "mlflow",
+    "plotly",
+    "streamlit",
+]
+
+[project.optional-dependencies]
+notebook = ["seaborn", "matplotlib", "notebook"]
+dev = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/Toki-prog/daeh-prehospital-clustering"
+
+# The project is a set of scripts, not an importable package.
+[tool.setuptools]
+py-modules = []

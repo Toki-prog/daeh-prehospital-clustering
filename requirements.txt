@@ -1,0 +1,29 @@
+# Data processing
+duckdb>=1.1      # strict_mode option used in sql/feature_engineering.sql
+pandas
+numpy
+pyarrow
+
+# Validation
+pandera
+
+# Modeling
+scikit-learn
+hdbscan
+umap-learn
+scipy
+
+# Experiment tracking
+mlflow
+
+# Visualization and app
+plotly
+streamlit
+
+# EDA notebook
+seaborn
+matplotlib
+notebook
+
+# To pin exact versions from your working environment, run:
+#   pip freeze | grep -iE "^(duckdb|pandas|numpy|pyarrow|pandera|scikit-learn|hdbscan|umap-learn|scipy|mlflow|plotly|streamlit|seaborn|matplotlib|notebook)=="

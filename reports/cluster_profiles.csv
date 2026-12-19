@@ -1,0 +1,3 @@
+cluster,total_events,avg_duration_min,median_duration_min,p90_duration_min,avg_creation_latency_sec,pct_priority_1,pct_fast_dispatch,pct_fast_arrival,pct_hospital_transfer,pct_event_not_found,pct_night_event,annual_volatility_cv,n_zones
+0,3204.0,63.15,57.36,102.14,127.76,0.646,0.505,0.316,0.606,0.016,0.392,0.333,119
+1,805.5,51.24,48.6,84.83,99.335,0.67,0.642,0.581,0.668,0.014,0.356,0.903,4
